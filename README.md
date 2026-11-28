@@ -19,7 +19,7 @@ and the settings panel behaves exactly like stock DSH again.
 ## 安装 / Install
 
 ```sh
-dsh plugin add <owner>/dsh-drag-settings
+dsh plugin add 645214/dsh-drag-settings
 ```
 
 然后硬刷新页面（`Ctrl + Shift + R`）。 / Then hard-refresh the page (`Ctrl + Shift + R`).
