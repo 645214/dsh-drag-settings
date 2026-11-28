@@ -6,6 +6,8 @@ Long-press the top edge of the DSH settings panel to drag it anywhere inside the
 While it is open the rest of the app stays clickable and scrollable. Turn the plugin off
 and the settings panel behaves exactly like stock DSH again.
 
+![The settings panel dragged to the lower-right corner, with the chat still usable behind it](assets/screenshot.png)
+
 ## 它做什么 / What it does
 
 - **拖动**：在设置面板顶部 56px 内按住约 100ms（或直接拖动），面板跟随鼠标移动；位置按面板记忆，关掉再打开还在原处。1/2 屏内始终保留可见，不会拖丢。
